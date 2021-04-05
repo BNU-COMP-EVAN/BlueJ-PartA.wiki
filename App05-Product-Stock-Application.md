@@ -67,7 +67,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | quantity = 0 | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | "Your value is less than zero | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed | "There are 3 remaining product Samsung in their name | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | 11 Product listed | |
 
 *Rename should have been added, and rename with a blank name*
 
