@@ -52,10 +52,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Product Added | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Product Added  | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
@@ -77,9 +77,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+*Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon
+* Include prices for items in the Product list
+* Enable sorting of items to alphabetical order
+* Include various pages to view items
+* Include carousel wheel to view items side by side
+* Gives a choice to the user to change preferred currency
