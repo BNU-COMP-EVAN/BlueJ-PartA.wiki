@@ -3,7 +3,7 @@ ID: 22026088
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc Computing
 I have always been intrigued by how developers create products through the use of coding.
-I also have a keen interest in Cybersecurity, especially in ethical hacking.
+I also have a keen interest in Cybersecurity, especially in ethical hacking. I applied in the computing course to enhance my knowledge in coding and other aspects of the Computing program
 ## CO453 Lesson: Thurs 14:00
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()   
